@@ -1,0 +1,46 @@
+{
+  "placeholderImages": [
+    {
+      "id": "angry",
+      "description": "Angry",
+      "imageUrl": "https://images.unsplash.com/photo-1609852234838-147db6815968?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhbmdyeSUyMGZhY2V8ZW58MHx8fHwxNzYzNzI4ODA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "angry face"
+    },
+    {
+      "id": "disgust",
+      "description": "Disgust",
+      "imageUrl": "https://images.unsplash.com/photo-1601412436518-3c690b92b43f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkaXNndXN0ZWQlMjBmYWNlfGVufDB8fHx8MTc2MzcyODgxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "disgusted face"
+    },
+    {
+      "id": "fear",
+      "description": "Fear",
+      "imageUrl": "https://images.unsplash.com/photo-1578603977790-d1bb5b6b4e47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzY2FyZWQlMjBmYWNlfGVufDB8fHx8MTc2MzcyODgxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scared face"
+    },
+    {
+      "id": "happy",
+      "description": "Happy",
+      "imageUrl": "https://images.unsplash.com/photo-1579600161224-cac5a2971069?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoYXBweSUyMGZhY2V8ZW58MHx8fHwxNzYzNzI4ODA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy face"
+    },
+    {
+      "id": "sad",
+      "description": "Sad",
+      "imageUrl": "https://images.unsplash.com/photo-1517545084371-4a575dde2a02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzYWQlMjBmYWNlfGVufDB8fHx8MTc2MzcyODgxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sad face"
+    },
+    {
+      "id": "surprise",
+      "description": "Surprise",
+      "imageUrl": "https://images.unsplash.com/photo-1498309313100-e308c8946b45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3VycHJpc2VkJTIwZmFjZXxlbnwwfHx8fDE3NjM2OTIzNTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "surprised face"
+    },
+    {
+      "id": "neutral",
+      "description": "Neutral",
+      "imageUrl": "https://images.unsplash.com/photo-1662542997180-ffaaeede39f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxuZXV0cmFsJTIwZmFjZXxlbnwwfHx8fDE3NjM3Mjg4MTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neutral face"
+    }
+  ]
+}
